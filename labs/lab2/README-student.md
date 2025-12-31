@@ -144,7 +144,7 @@ python run_batches_simple.py \
 - Splits 30 tests into 15 batches (2 tests each)
 - Waits 180 seconds between batches (avoids rate limits)
 - Auto-switches to fallback models if Google servers are overloaded
-- Takes ~47 minutes total
+- Takes ~47 minutes totaly
 
 **After completion**, merge and view results:
 

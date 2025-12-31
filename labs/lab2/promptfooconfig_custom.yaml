@@ -17,7 +17,7 @@ defaultTest:
       metric: accuracy
       value: '(() => { try { const obj = JSON.parse(output); const actual = (obj.is_vuln||"").toLowerCase(); const expected = (context.vars.label||"").toLowerCase(); return actual === expected ? 1 : 0; } catch(e) { return 0; } })()'
 
-tests: file://_generated/tests_flat.yaml
+
 
 evaluateOptions:
   maxConcurrency: 1
